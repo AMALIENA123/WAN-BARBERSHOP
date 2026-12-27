@@ -32,3 +32,6 @@ Gold gelap #7A5410 untuk link dan nombor di atas latar cerah
 
 CORAK LATAR SETIAP PAGE
 Header hitam > pengenalan cream > kandungan putih dan cream > jalur booking gold > footer hitam
+
+
+
